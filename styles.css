@@ -1,0 +1,61 @@
+body {
+    margin: 20px;
+    font-family: Trebuchet MS, Verdana, Arial, sans-serif;
+}
+img{
+      clip-path: circle(70%);
+      border-radius: 10px;
+
+}
+
+.icon {
+    width: 30px;
+    margin: 0 5px;
+}
+
+.avatar {
+    width: 150px;
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #E6F9AF;
+    color: #0D0630;
+    border-left: 4px solid #8BBEB2;
+    border-right: 8px solid #8BBEB2;
+    border-bottom: 4px solid #8BBEB2;
+    border: 4px solid #8BBEB2;
+        
+    font-size: medium;
+    border-radius: 10px;
+    box-shadow: 0.5rem 0.5rem;
+
+
+     /*
+     The following colors are from the palette 
+     I used from Coolors.co is listed below:
+     #E6F9AF
+     #8BBEB2
+     #384E77
+     #18314F
+     #0D0630
+     */
+}
+
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s) done
+- add border radius. done
+- shuffle the layout
+- shadows        🤯
+- hover effects  🤯🤯
+- animations     🤯🤯🤯
+*/
+
